@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+}
+#wrapper {
+  max-width: 1000px;
+  margin: 0px auto;
+}
+#header {
+  background: lightskyblue;
+  padding: 0px;
+  color: rgb(221, 40, 40);
+  text-align: center;
+}
+#main-content {
+  display: flex;
+  min-height: 500px;
+}
+h3 {
+  text-align: center;
+  color: red;
+}
+#content {
+  flex-basis: 70%;
+}
+#sidebar {
+  flex-basis: 30%;
+}
+#footer {
+  background: lightskyblue;
+  padding: 0px;
+}
+a {
+  color: red;
+}
+#Bảng-điểm th {
+    background-color: aqua;
+  text-align: center;
+  color: red;
+}
+#Bảng-điểm td {
+  text-align: justify;
+  color: darkmagenta;
+}
+#TTV th {
+    background-color: aquamarine;
+  text-align: center;
+  color: fuchsia;
+}
+#TTV td {
+  text-align: center;
+  color:brown;
+}
